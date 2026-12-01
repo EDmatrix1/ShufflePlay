@@ -1,0 +1,1 @@
+# GameSpec → readable rules text (rule renderer)

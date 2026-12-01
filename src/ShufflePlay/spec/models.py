@@ -1,0 +1,1 @@
+# Pydantic classes: GameSpec, Deal, Phase, Action, etc.

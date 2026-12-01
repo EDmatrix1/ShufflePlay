@@ -1,0 +1,1 @@
+# seat fairness, skill gap, length, draws

@@ -1,0 +1,1 @@
+# writes schema/gamespec.v1.json
